@@ -1,3 +1,11 @@
+/*
+ * Dragon areas from Odin
+ * Copyright (c) 2025, odtheking
+ * under the BSD-3-Clause license https://github.com/odtheking/Odin/blob/925f086354c732296fabd362b50d9b74bffef9af/LICENSE
+ * https://github.com/odtheking/Odin/blob/925f086354c732296fabd362b50d9b74bffef9af/src/main/kotlin/com/odtheking/odin/features/impl/boss/WitherDragonsEnum.kt
+ *
+ * Modified by TripleA26, 2026
+ */
 package dev.triplea.addons.feature
 
 import net.minecraft.client.renderer.feature.CustomFeatureRenderer

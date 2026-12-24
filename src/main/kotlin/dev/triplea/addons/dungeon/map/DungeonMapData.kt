@@ -1,3 +1,13 @@
+/*
+ * Adapted from NoammAddons
+ * Copyright (c) 2026, Noamm9 and contributors
+ * under the GPL-3.0 license https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/LICENSE
+ * https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/src/main/kotlin/com/github/noamm9/utils/dungeons/map/core/RoomType.kt
+ * https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/src/main/kotlin/com/github/noamm9/utils/dungeons/map/core/DoorType.kt
+ * https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/src/main/kotlin/com/github/noamm9/utils/dungeons/map/core/RoomState.kt
+ *
+ * Modified by TripleA26, 2026
+ */
 package dev.triplea.addons.dungeon.map
 
 import com.google.gson.JsonParser

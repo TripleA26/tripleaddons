@@ -1,3 +1,11 @@
+/*
+ * Relic and cauldron positions from NoammAddons
+ * Copyright (c) 2026, Noamm9 and contributors
+ * under the GPL-3.0 license https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/LICENSE
+ * https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/src/main/kotlin/com/github/noamm9/utils/dungeons/enums/WitherRelic.kt
+ *
+ * Modified by TripleA26, 2026
+ */
 package dev.triplea.addons.dungeon
 
 /** The five relics of M7: where each one appears and the cauldron it goes to. */

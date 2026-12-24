@@ -1,3 +1,11 @@
+/*
+ * Party message patterns based on SkyHanni
+ * Copyright (c) the SkyHanni contributors
+ * under the LGPL-2.1 license https://github.com/hannibal002/SkyHanni/blob/38124de1e7d7b0d8a9188f98e0e63ecdbf142e6c/LICENSE
+ * https://github.com/hannibal002/SkyHanni/blob/38124de1e7d7b0d8a9188f98e0e63ecdbf142e6c/src/main/java/at/hannibal2/skyhanni/data/PartyApi.kt
+ *
+ * Modified by TripleA26, 2026
+ */
 package dev.triplea.addons.feature
 
 import dev.triplea.addons.config.AddonsConfig

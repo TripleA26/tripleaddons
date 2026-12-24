@@ -6,7 +6,7 @@ plugins {
     kotlin("jvm") version "2.5.0"
 }
 
-version = "0.67.0"
+version = "0.67.1"
 group = "dev.triplea.addons"
 
 val modVersion = project.version.toString()
@@ -18,7 +18,10 @@ base {
 }
 
 tasks.jar {
-    into("META-INF") { from("LICENSE", "THIRD_PARTY_NOTICES.md") }
+    into("META-INF") {
+        from("LICENSE", "THIRD_PARTY_NOTICES.md")
+        from("licenses") { into("licenses") }
+    }
     // Remove the jars of older versions so build/libs always holds only the current ones.
     doFirst {
         layout.buildDirectory.dir("libs").get().asFile.listFiles()

@@ -167,14 +167,16 @@ The two jars are saved in `build/libs`.
 
 ## Credits
 
-TripleAddons was inspired by these mods and made with their help:
+TripleAddons is not made from scratch: parts of its code and data are adapted from these mods. Thanks to their authors.
 
-- [NoammAddons](https://github.com/Noamm9/NoammAddons), also the source of the dungeon room data
-- [Odin](https://github.com/odtheking/Odin), also the source of the Water Board, Boulder and Creeper Beams answers and of how the terminals are laid out
-- [Hypixel SkyBlock Wiki](https://hypixelskyblock.minecraft.wiki), the source of the Quiz answers
-- [Skyblocker](https://github.com/SkyblockerMod/Skyblocker)
-- [SkyHanni](https://github.com/hannibal002/SkyHanni)
-- [IllegalMap](https://github.com/UnclaimedBloom6/IllegalMap)
+- [NoammAddons](https://github.com/Noamm9/NoammAddons) by Noamm9 and contributors (GPL-3.0): the party tracking, the dungeon map and its room data, the score, the starred mobs, boss timers and more
+- [Odin](https://github.com/odtheking/Odin) by odtheking (BSD-3-Clause): the Water Board, Boulder, Creeper Beams and Teleport Maze solvers and answers, the terminal layouts, the dragons and more
+- [Skyblocker](https://github.com/SkyblockerMod/Skyblocker) (LGPL-3.0): how Tic Tac Toe and Ice Path are read
+- [SkyHanni](https://github.com/hannibal002/SkyHanni) (LGPL-2.1): the party message patterns of auto kick
+- [IllegalMap](https://github.com/UnclaimedBloom6/IllegalMap) by UnclaimedBloom6 (MIT): ideas for the map
+- [Hypixel SkyBlock Wiki](https://hypixelskyblock.minecraft.wiki): the Quiz answers
+
+Each file that comes from another mod says so at the top, and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) has the full list with links to the originals.
 
 Shoutout to **Pr0tuberancia**, the main tester of the mod.
 

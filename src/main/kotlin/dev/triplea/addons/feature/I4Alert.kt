@@ -1,3 +1,11 @@
+/*
+ * Platform check from NoammAddons
+ * Copyright (c) 2026, Noamm9 and contributors
+ * under the GPL-3.0 license https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/LICENSE
+ * https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/src/main/kotlin/com/github/noamm9/features/impl/floor7/devices/I4Helper.kt
+ *
+ * Modified by TripleA26, 2026
+ */
 package dev.triplea.addons.feature
 
 import dev.triplea.addons.config.AddonsConfig

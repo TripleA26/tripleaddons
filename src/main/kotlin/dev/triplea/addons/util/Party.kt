@@ -1,3 +1,11 @@
+/*
+ * Party tracking adapted from the PartyUtils of NoammAddons
+ * Copyright (c) 2026, Noamm9, with contributions by Haloys and jcnlk
+ * under the GPL-3.0 license https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/LICENSE
+ * https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/src/main/kotlin/com/github/noamm9/utils/PartyUtils.kt
+ *
+ * Modified by TripleA26, 2026
+ */
 package dev.triplea.addons.util
 
 import dev.triplea.addons.event.ChatEvent

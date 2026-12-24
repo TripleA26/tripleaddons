@@ -1,3 +1,19 @@
+/*
+ * Adapted from NoammAddons
+ * Copyright (c) 2026, Noamm9 and contributors
+ * under the GPL-3.0 license https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/LICENSE
+ * https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/src/main/kotlin/com/github/noamm9/utils/dungeons/map/handlers/HotbarMapScanner.kt
+ * https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/src/main/kotlin/com/github/noamm9/utils/dungeons/map/handlers/DungeonScanner.kt
+ * https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/src/main/kotlin/com/github/noamm9/utils/dungeons/map/utils/ScanUtils.kt
+ * https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/src/main/kotlin/com/github/noamm9/utils/dungeons/map/utils/MapUtils.kt
+ *
+ * Ideas for the map from IllegalMap
+ * Copyright (c) 2024 UnclaimedBloom6
+ * under the MIT license https://github.com/UnclaimedBloom6/IllegalMap/blob/e7f96e8fe2674043c08951b4f0f46baff8621419/LICENSE
+ * https://github.com/UnclaimedBloom6/IllegalMap/tree/e7f96e8fe2674043c08951b4f0f46baff8621419
+ *
+ * Modified by TripleA26, 2026
+ */
 package dev.triplea.addons.dungeon.map
 
 import dev.triplea.addons.dungeon.DungeonRun

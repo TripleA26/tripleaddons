@@ -1,3 +1,17 @@
+/*
+ * Tic Tac Toe reading and Ice Path position from Skyblocker
+ * Copyright (c) the Skyblocker contributors
+ * under the LGPL-3.0-or-later license https://github.com/SkyblockerMod/Skyblocker/blob/a82a6ab47ce2d773e2fc79404b54d01f7ffc2804/LICENSE
+ * https://github.com/SkyblockerMod/Skyblocker/blob/a82a6ab47ce2d773e2fc79404b54d01f7ffc2804/src/main/java/de/hysky/skyblocker/skyblock/dungeon/puzzle/TicTacToe.java
+ * https://github.com/SkyblockerMod/Skyblocker/blob/a82a6ab47ce2d773e2fc79404b54d01f7ffc2804/src/main/java/de/hysky/skyblocker/skyblock/dungeon/puzzle/IcePath.java
+ *
+ * Same map colors in NoammAddons
+ * Copyright (c) 2026, Noamm9 and contributors
+ * under the GPL-3.0 license https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/LICENSE
+ * https://github.com/Noamm9/NoammAddons/blob/5afbf38b186b10158a4db1812f062a8d1858a5b5/src/main/kotlin/com/github/noamm9/features/impl/dungeon/solvers/puzzles/TicTacToeSolver.kt
+ *
+ * Modified by TripleA26, 2026
+ */
 package dev.triplea.addons.feature.puzzle
 
 import dev.triplea.addons.dungeon.puzzle.IcePath
