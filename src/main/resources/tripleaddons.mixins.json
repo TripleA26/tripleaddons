@@ -1,0 +1,43 @@
+{
+  "required": true,
+  "package": "dev.triplea.addons.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "MixinEntity",
+    "MixinLevelRenderer",
+    "MixinMinecraft",
+    "MixinOptions",
+    "MixinKeyboardInput",
+    "MinecraftAccessor",
+    "BossHealthOverlayAccessor",
+    "MixinHud",
+    "MixinScreenEffectRenderer",
+    "MixinSkyRenderer",
+    "MixinLightmap",
+    "MixinAttributeTrackSampler",
+    "MixinClientPacketListener",
+    "MixinClientLevel",
+    "MixinClientCommonPacketListener",
+    "MixinMultiPlayerGameMode",
+    "MixinAbstractContainerScreen",
+    "MixinContainerScreen",
+    "MixinTextColor",
+    "MixinStyle",
+    "MixinChatComponentLines",
+    "MixinComponentRenderUtils",
+    "MixinPlayerTabOverlay",
+    "MixinSkyHanniTabListData",
+    "MixinSkyHanniTabLine",
+    "MixinSkyblockAddonsTabListParser",
+    "MixinSkyblockAddonsTabListRenderer",
+    "MixinSkyblockAddonsTabLine",
+    "MixinAvatarRenderer",
+    "MixinEntityRenderer",
+    "MixinEntityRenderDispatcher",
+    "MixinLivingEntityRenderer",
+    "MixinInventoryScreen"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

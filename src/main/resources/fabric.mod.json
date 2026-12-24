@@ -1,0 +1,31 @@
+{
+    "schemaVersion": 1,
+    "id": "tripleaddons",
+    "version": "${version}",
+    "name": "TripleAddons",
+    "description": "To prove that not all AI mods are slop. Dungeon and quality of life mod for Hypixel SkyBlock: live score, map, run splits, M7 dragon timers, Party Finder tools and custom skies.",
+    "icon": "assets/tripleaddons/icon.png",
+    "authors": ["TripleA"],
+    "contact": {
+        "homepage": "https://github.com/TripleA26/tripleaddons",
+        "sources": "https://github.com/TripleA26/tripleaddons",
+        "issues": "https://github.com/TripleA26/tripleaddons/issues"
+    },
+    "license": "GPL-3.0-only",
+    "environment": "client",
+    "mixins": ["tripleaddons.mixins.json"],
+    "entrypoints": {
+        "client": [
+            {
+                "adapter": "kotlin",
+                "value": "dev.triplea.addons.TripleAddons"
+            }
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=0.20.1",
+        "fabric-api": "*",
+        "fabric-language-kotlin": "*",
+        "minecraft": ["~26.2", "~26.3"]
+    }
+}

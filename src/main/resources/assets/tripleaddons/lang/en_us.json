@@ -1,0 +1,8 @@
+{
+  "key.category.tripleaddons.main": "TripleAddons",
+  "key.tripleaddons.menu": "Open TripleAddons menu",
+  "key.tripleaddons.hud_editor": "Open HUD editor",
+  "key.tripleaddons.requeue": "Requeue, or cancel the requeue",
+  "key.tripleaddons.fullbright": "Fullbright on or off",
+  "key.tripleaddons.link_slots": "Link slots (hold in the inventory)"
+}
